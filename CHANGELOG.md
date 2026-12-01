@@ -1,5 +1,27 @@
 # @unmap/app-data-explorer
 
+## 0.0.27
+
+### Patch Changes
+
+- @unmap/sdk@0.39.0
+- @unmap/maps@0.39.0
+
+## 0.0.26
+
+### Patch Changes
+
+- Updated dependencies [a58e012]
+  - @unmap/maps@0.38.0
+  - @unmap/sdk@0.38.0
+
+## 0.0.25
+
+### Patch Changes
+
+- @unmap/sdk@0.37.3
+- @unmap/maps@0.37.3
+
 ## 0.0.24
 
 ### Patch Changes
