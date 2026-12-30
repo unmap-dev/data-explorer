@@ -1,5 +1,12 @@
 # @unmap/app-data-explorer
 
+## 0.0.30
+
+### Patch Changes
+
+- @unmap/sdk@0.41.0
+- @unmap/maps@0.41.0
+
 ## 0.0.29
 
 ### Patch Changes
